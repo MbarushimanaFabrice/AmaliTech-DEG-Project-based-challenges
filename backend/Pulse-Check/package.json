@@ -1,13 +1,18 @@
 {
   "name": "pulse-check-api",
   "version": "1.0.0",
-  "description": "Dead Man's Switch API for CritMon Servers Inc. — monitors remote device heartbeats and alerts when devices go silent.",
-  "main": "/app.js",
+  "description": "Dead Man's Switch API for CritMon Servers Inc. \u2014 monitors remote device heartbeats and alerts when devices go silent.",
+  "main": "app.js",
   "scripts": {
-    "start": "node /app.js",
-    "dev": "nodemon /app.js"
+    "start": "node init && node app.js",
+    "dev": "node init && nodemon app.js"
   },
-  "keywords": ["monitoring", "heartbeat", "deadmans-switch", "watchdog"],
+  "keywords": [
+    "monitoring",
+    "heartbeat",
+    "deadmans-switch",
+    "watchdog"
+  ],
   "author": "Pulse-Check-API",
   "license": "MIT",
   "dependencies": {
